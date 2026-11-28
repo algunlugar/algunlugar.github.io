@@ -22,3 +22,8 @@ html.oscuro .navegacion {
 .numero-pagina {
   text-align: center;
 }
+
+.indice-regreso {
+  display: inline-block;
+  padding-bottom: 25px;
+}
