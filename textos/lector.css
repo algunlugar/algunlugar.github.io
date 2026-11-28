@@ -27,3 +27,9 @@ html.oscuro .navegacion {
   display: inline-block;
   padding-bottom: 30px;
 }
+
+.poema-visual div:nth-child(2) span:last-child,
+.poema-visual div:nth-child(3) span:last-child,
+.poema-visual div:nth-child(4) span:last-child {
+  transform: translateX(-15px);
+}
