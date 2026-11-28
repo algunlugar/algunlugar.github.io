@@ -97,6 +97,25 @@
         padding-bottom: 20px;
       }
     }
+  
+  .anio {
+  color: #999999;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+.descripcion {
+  color: #999999;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+  .descripcion {
+    font-size: 12px;
+  }
+}
   </style>
 </head>
 
@@ -112,19 +131,37 @@
 
     <nav aria-label="Libros">
 
-      <a href="no-es-sino-palabras/">No es sino palabras esta muda certeza</a>
+  <div class="libro">
+    <a href="no-es-sino-palabras/">No es sino palabras esta muda certeza <span class="anio">(2016)</span></a>
+    <div class="descripcion">poesía en prosa</div>
+  </div>
 
-      <a href="vana-magia/">Vana magia</a>
+  <div class="libro">
+    <a href="vana-magia/">Vana magia <span class="anio">(2018)</span></a>
+    <div class="descripcion">prosa poética</div>
+  </div>
 
-      <a href="ocurre-la-espera/">Ocurre la espera</a>
+  <div class="libro">
+    <a href="ocurre-la-espera/">Ocurre la espera <span class="anio">(2020)</span></a>
+    <div class="descripcion">novela fragmentaria</div>
+  </div>
 
-      <a href="invocaciones/">Invocaciones</a>
+  <div class="libro">
+    <a href="invocaciones/">Invocaciones <span class="anio">(2021)</span></a>
+    <div class="descripcion">haikus, coplas, versos y poesía visual y experimental</div>
+  </div>
 
-      <a href="basta-con-respirar/">Basta con respirar</a>
+  <div class="libro">
+    <a href="basta-con-respirar/">Basta con respirar <span class="anio">(2022)</span></a>
+    <div class="descripcion">poesía</div>
+  </div>
 
-      <a href="apuntes-para-un-mundo/">Apuntes para un mundo</a>
+  <div class="libro">
+    <a href="apuntes-para-un-mundo/">Apuntes para un mundo <span class="anio">(2026)</span></a>
+    <div class="descripcion">microficciones</div>
+  </div>
 
-    </nav>
+</nav>
 
   </main>
 
