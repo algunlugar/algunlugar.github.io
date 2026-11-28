@@ -1,1 +1,169 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vana magia | Algún Lugar</title><link rel="stylesheet" href="../lector.css"><link rel="stylesheet" href="estilos.css"><script src="../lector.js" defer></script></head><body><header><a href="../">← textos</a><button id="tema" type="button">modo oscuro</button></header><main id="lector" aria-live="polite">Cargando…</main></body></html>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Textos | Algún Lugar</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #000000;
+      color: #eeeeee;
+      font-family: Georgia, serif;
+    }
+
+    .biblioteca {
+      width: 100%;
+      max-width: 650px;
+      margin: 0 auto;
+      padding-bottom: 40px;
+    }
+
+    .regreso {
+      display: inline-block;
+      margin: 18px 30px;
+      color: #cccccc;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .regreso:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .fotografia {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1.7 / 1;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    nav {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+      padding: 32px 30px 20px;
+    }
+
+    nav a {
+      color: #dddddd;
+      text-decoration: none;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    nav a::after {
+      content: "\00a0\2192";
+      color: #999999;
+      margin-left: 5px;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    nav a:hover::after {
+      color: #ffffff;
+    }
+
+    @media (max-width: 600px) {
+      .regreso {
+        margin: 15px 22px;
+        font-size: 13px;
+      }
+
+      nav {
+        padding: 25px 22px 15px;
+        gap: 25px;
+      }
+
+      nav a {
+        font-size: 15px;
+      }
+
+      .biblioteca {
+        padding-bottom: 20px;
+      }
+    }
+  
+  .anio {
+  color: #999999;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+.descripcion {
+  color: #999999;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+  .descripcion {
+    font-size: 12px;
+  }
+}
+  </style>
+</head>
+
+<body>
+
+  <main class="biblioteca">
+
+    <a class="regreso" href="../">← inicio</a>
+
+    <img class="fotografia"
+         src="../biblioteca2.jpg"
+         alt="Cables bajo un cielo gris">
+
+    <nav aria-label="Libros">
+
+  <div class="libro">
+    <a href="no-es-sino-palabras/">No es sino palabras esta muda certeza <span class="anio">(2016)</span></a>
+    <div class="descripcion">poesía en prosa</div>
+  </div>
+
+  <div class="libro">
+    <a href="vana-magia/">Vana magia <span class="anio">(2018)</span></a>
+    <div class="descripcion">prosa poética</div>
+  </div>
+
+  <div class="libro">
+    <a href="ocurre-la-espera/">Ocurre la espera <span class="anio">(2020)</span></a>
+    <div class="descripcion">novela fragmentaria</div>
+  </div>
+
+  <div class="libro">
+    <a href="invocaciones/">Invocaciones <span class="anio">(2021)</span></a>
+    <div class="descripcion">haikus, coplas, versos y poesía visual y experimental</div>
+  </div>
+
+  <div class="libro">
+    <a href="basta-con-respirar/">Basta con respirar <span class="anio">(2022)</span></a>
+    <div class="descripcion">poesía</div>
+  </div>
+
+  <div class="libro">
+    <a href="apuntes-para-un-mundo/">Apuntes para un mundo <span class="anio">(2026)</span></a>
+    <div class="descripcion">microficciones</div>
+  </div>
+
+</nav>
+
+  </main>
+
+</body>
+</html>
