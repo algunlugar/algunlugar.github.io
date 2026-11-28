@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Textos | Algún Lugar</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #000000;
+      color: #eeeeee;
+      font-family: Georgia, serif;
+    }
+
+    .biblioteca {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 100vh;
+      min-height: 100dvh;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 25px 30px 50px;
+    }
+
+    .regreso {
+      align-self: flex-start;
+      color: #cccccc;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .regreso:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    nav {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 30px;
+      margin-top: 80px;
+    }
+
+    nav a {
+      color: #eeeeee;
+      text-decoration: none;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    nav a::after {
+      content: " →";
+      color: #999999;
+      margin-left: 8px;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    nav a:hover::after {
+      color: #ffffff;
+    }
+
+    .fotografia {
+      min-height: 100%;
+      background-image: url("../biblioteca.jpg");
+      background-size: cover;
+      background-position: center;
+    }
+
+    @media (max-width: 600px) {
+      .biblioteca {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .panel {
+        display: contents;
+      }
+
+      .regreso {
+        order: 0;
+        margin: 20px;
+        font-size: 13px;
+      }
+
+      .fotografia {
+        order: 1;
+        width: 100%;
+        height: 38vh;
+        min-height: 0;
+      }
+
+      nav {
+        order: 2;
+        margin: 0;
+        padding: 35px 25px 45px;
+        gap: 23px;
+      }
+
+      nav a {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="biblioteca">
+
+    <section class="panel">
+
+      <a class="regreso" href="../">← inicio</a>
+
+      <nav aria-label="Libros">
+
+        <a href="no-es-sino-palabras/">
+          No es sino palabras esta muda certeza
+        </a>
+
+        <a href="vana-magia/">
+          Vana magia
+        </a>
+
+        <a href="ocurre-la-espera/">
+          Ocurre la espera
+        </a>
+
+        <a href="invocaciones/">
+          Invocaciones
+        </a>
+
+        <a href="basta-con-respirar/">
+          Basta con respirar
+        </a>
+
+        <a href="apuntes-para-un-mundo/">
+          Apuntes para un mundo
+        </a>
+
+      </nav>
+
+    </section>
+
+    <div class="fotografia" role="img"
+         aria-label="Poste de luz bajo un cielo gris">
+    </div>
+
+  </main>
+
+</body>
+</html>
