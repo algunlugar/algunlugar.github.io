@@ -11,7 +11,7 @@
       "id": "epigrafe",
       "titulo": "Epígrafe",
       "ocultarTitulo": true,
-      "html": "<p class=\"derecha\"><em>Então escrever é o modo de quem tem a palavra como isca: </em></p>\n<p class=\"derecha\"><em>a palavra pescando o que não é palavra. </em></p>\n<p class=\"derecha\">Clarice Lispector</p>"
+      "html": "<p class=\"derecha\"><em>Então escrever é o modo de quem tem a palavra como isca: </em></p>\n<p class=\"derecha\"><em>a palavra pescando o que não é palavra. </em></p>\n<div class=\"pausa\"></div>\n<p class=\"derecha\">Clarice Lispector</p>"
     },
     {
       "id": "diciembre-2",
