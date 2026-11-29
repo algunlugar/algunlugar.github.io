@@ -79,6 +79,38 @@ jobs:
           print(f"Fotografías procesadas: {len(fotografias)}")
           PY
 
+      - name: Actualizar versiones de CSS y JavaScript
+        run: |
+          python3 - <<'PY'
+          import re
+          import hashlib
+          from pathlib import Path
+
+          for pagina in Path(".").rglob("*.html"):
+              texto = pagina.read_text(encoding="utf-8")
+
+              def actualizar(coincidencia):
+                  atributo, ruta = coincidencia.groups()
+                  archivo = pagina.parent / ruta
+
+                  if not archivo.is_file():
+                      return coincidencia.group(0)
+
+                  version = hashlib.sha256(
+                      archivo.read_bytes()
+                  ).hexdigest()[:12]
+
+                  return f'{atributo}="{ruta}?v={version}"'
+
+              texto = re.sub(
+                  r'(href|src)="([^"?:#]+\.(?:css|js))(?:\?v=[^"]*)?"',
+                  actualizar,
+                  texto
+              )
+
+              pagina.write_text(texto, encoding="utf-8")
+          PY
+
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
 
