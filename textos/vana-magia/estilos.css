@@ -2,3 +2,32 @@ article p {white-space:pre-wrap;tab-size:4;}
 .vana-foto {margin:2em auto 0;text-align:center;}
 .vana-foto img {display:block;max-width:100%;height:auto;margin:auto;}
 .vana-nota {font-size:.8em;margin-top:2em;border-top:1px solid #999;padding-top:1em;}
+.vana-escalonada {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8%;
+  align-items: start;
+  margin: 2em 0;
+}
+
+.vana-escalonada p {
+  text-align: justify;
+  text-indent: 0;
+  margin: 0;
+  line-height: 1.8;
+}
+
+.vana-escalonada p:nth-child(2) {
+  margin-top: 3.6em;
+}
+
+.vana-escalonada p:nth-child(3) {
+  margin-top: 7.2em;
+}
+
+@media (max-width: 600px) {
+  .vana-escalonada {
+    gap: 5%;
+    font-size: 0.85em;
+  }
+}
