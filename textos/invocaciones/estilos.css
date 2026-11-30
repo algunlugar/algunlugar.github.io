@@ -12,3 +12,8 @@
  .inv-texto.visual { font-size: .8em; }
  .inv-texto.visual p { margin-left:0 !important; }
 }
+
+@media(max-width:600px) {
+ .inv-texto.experimental span[style*="font-variant:small-caps"] { font-size:1.15em; }
+ .inv-texto.visual.desaparicion { font-size:1em; }
+}
