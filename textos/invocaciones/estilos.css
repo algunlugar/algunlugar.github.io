@@ -1,0 +1,14 @@
+/* Estilos exclusivos de Invocaciones */
+.inv-texto { --inv-sangria: 27.27%; }
+.inv-texto p { margin-top:0; margin-bottom:0; white-space:pre-wrap; tab-size:4; hyphens:none; }
+.inv-pausa { height:1.85em; }
+.inv-texto.breves > p:first-child { margin-bottom:2em; }
+.inv-texto.visual { overflow-x:auto; }
+.inv-texto.visual p { line-height:1.85; }
+.inv-texto.portadilla > p:first-child { margin-bottom:1em; }
+@media(max-width:600px) {
+ .inv-texto { --inv-sangria: 8%; }
+ .inv-texto.experimental p { margin-left:0 !important; }
+ .inv-texto.visual { font-size: .8em; }
+ .inv-texto.visual p { margin-left:0 !important; }
+}
