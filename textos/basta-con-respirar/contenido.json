@@ -1,0 +1,401 @@
+{
+  "titulo": "Basta con respirar",
+  "secciones": [
+    {
+      "id": "bloque-0",
+      "titulo": "Nota",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto nota\"><p style=\"text-align:left\"><strong>Nota</strong></p>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:justify;text-indent:1.5em\"><em>Los días. Las noches. Los atardeceres, que cambian y son uno. Las ideas, que son inútiles y nos salvan del silencio. Las paradojas y las metáforas. Las caminatas, que llegan más lejos que el cuerpo. El sueño, que llega más lejos que la noche. El agua, que recorre tu espalda y tu pelo en mi memoria. El tiempo, que es una palabra. Los poetas, que ya nombraron esto sin nombre. La muerte, que nos nombra cada día. </em><em>Los nombres, que regresan con otras caras</em><em>. L</em><em>a vida</em><em> de </em><em>mi padre y </em><em>la</em><em> de</em><em> cualquiera.</em></p>\n<p style=\"text-align:justify;text-indent:1.5em\"><em>Nada de esto que he nombrado está en este libro que los nombra. </em><em>Debe ser</em><em> eso la poesía</em><em>,</em><em> </em><em>e</em><em>vocación fantasma, registro del tiempo que </em><em>desaparece</em><em>, d</em><em>ecir</em><em> la hora que</em><em> ya no es</em><em>.</em></p>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:right\">11 de diciembre de 2022</p></div>"
+    },
+    {
+      "id": "bloque-1",
+      "titulo": "Epígrafes",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto epigrafes\"><p style=\"text-align:right\"><em>Uno apenas es una cosa cierta</em></p>\n<p style=\"text-align:right\"><em>que se deja vivir, morir apenas,</em></p>\n<p style=\"text-align:right\"><em>y olvida cada instante, de tal modo</em></p>\n<p style=\"text-align:right\"><em>que cada instante, nuevo, lo sorprenda.</em></p>\n<p style=\"text-align:right\"><span style=\"font-variant:small-caps\">Jaime Sabines</span></p>\n<div class=\"basta-pausa\"></div>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:right\"><em>Pero yo sé que no tendremos sino rostros y palabras y, finalmente, </em></p>\n<p style=\"text-align:right\"><em>nada que podamos saber nuestro en forma cierta. </em></p>\n<p style=\"text-align:right\"><span style=\"font-variant:small-caps\">Humberto Navarro</span></p></div>"
+    },
+    {
+      "id": "bloque-2",
+      "titulo": "con qué habré de recibirte, fecha viajera, si no tengo nada",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">con qué habré de recibirte, fecha viajera, si no tengo nada</p>\n<p style=\"text-align:left\">sólo una muerte que no es mía y me acompaña</p>\n<p style=\"text-align:left\">sólo una vida que es la mía y me rehúye</p>\n<p style=\"text-align:left\">sólo un nombre y una cara que pierdo a cada descuido del espejo</p>\n<p style=\"text-align:left\">sólo un poema que no habré escrito nunca</p>\n<p style=\"text-align:left\">sólo un nunca y un siempre que dicen lo mismo, mienten lo mismo</p>\n<p style=\"text-align:left\">y un cúmulo de olvidos</p>\n<p style=\"text-align:left\">certeza de no tener certezas, querer aullar silencio</p>\n<p style=\"text-align:left\">corazón molido a golpes, saco de boxeo que viene y va</p>\n<p style=\"text-align:left\">sólo unos pies cansados de caminar</p>\n<p style=\"text-align:left\">una sombra sin cuerpo, una foto de la luz sin más</p>\n<p style=\"text-align:left\">una tristeza sin motivo y con todos los motivos</p>\n<p style=\"text-align:left\">soy un hombre en este momento y este lugar</p>\n<p style=\"text-align:left\">soy un hombre que desvive, poco más</p></div>"
+    },
+    {
+      "id": "bloque-3",
+      "titulo": "un hombre mira un atardecer",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">un hombre mira un atardecer</p>\n<p style=\"text-align:left\">el mismo atardecer diferente de siempre con los mismos ojos del niño que ha cambiado:</p>\n<p style=\"text-align:left\">así le doy vueltas a una vieja idea mía que por cierto no es mía</p>\n<p style=\"text-align:left\">en compañía recuerdo siempre la soledad</p>\n<p style=\"text-align:left\">en la abundancia recuerdo siempre la carencia</p>\n<p style=\"text-align:left\">el amor siempre es el mismo, permanece, acaso cambia de nombre y permanece</p>\n<p style=\"text-align:left\">y un hombre mira un atardecer y se pregunta</p>\n<p style=\"text-align:left\">por esto de ver verso en cada indicio de universo</p>\n<p style=\"text-align:left\">apreciar por igual la luna y la blanca palabra “luna”</p>\n<p style=\"text-align:left\">y la plural muerte nuestra y mía de cada día</p></div>"
+    },
+    {
+      "id": "bloque-4",
+      "titulo": "una foto de mi padre a mi edad de ahora",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">una foto de mi padre a mi edad de ahora</p>\n<p style=\"text-align:left\">barba cuidada en su desorden y tez morena</p>\n<p style=\"text-align:left\">ojos de borracho contento en su tristeza</p>\n<p style=\"text-align:left\">me sostenía en los brazos, un bebé inexpresivo y como ausente</p>\n<p style=\"text-align:left\">y mi padre era yo como soy ahora y el bebé quién sabe</p>\n<p style=\"text-align:left\">y no sorprende que la vida haga estas bromas crueles</p>\n<p style=\"text-align:left\">y bellas</p></div>"
+    },
+    {
+      "id": "bloque-5",
+      "titulo": "darse cuenta a cualquier hora de cómo la aguja del reloj",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">darse cuenta a cualquier hora de cómo la aguja del reloj</p>\n<p style=\"text-align:left\">pasa siempre con cuidado una hora crucial, sabida:</p>\n<p style=\"text-align:left\">la hora de la muerte, vivida tantas veces sin saberlo</p>\n<p style=\"text-align:left\">y que un día, lo sabré, será la hora verdadera</p>\n<p style=\"text-align:left\">cuando las palabras que nunca he usado sonarán necesarias en otras bocas</p>\n<p style=\"text-align:left\">y los libros que no añadiré a mis libros empolvarán otros estantes</p>\n<p style=\"text-align:left\">y las ruinas que no andaré, distancias apenas de tiempo, alojarán otras sombras</p>\n<p style=\"text-align:left\">y los ojos que no miraré mirarán otros ríos espejos</p>\n<p style=\"text-align:left\">prueba de la carencia, la insignificancia, la vacuidad, en nadie puestas:</p>\n<p style=\"text-align:left\">hay un gusano llamándose <em>hombre</em> en este largo árbol genealógico</p>\n<p style=\"text-align:left\">y en el aire está irresuelta la receta de vivir</p></div>"
+    },
+    {
+      "id": "bloque-6",
+      "titulo": "tal vez nos han lanzado",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">tal vez nos han lanzado</p>\n<p style=\"text-align:left\">como dados, dados no aleatorios</p>\n<p style=\"text-align:left\">sobre un tablero de reglas secretas</p>\n<p style=\"text-align:left\">reglas secretas y, una vez reveladas, cambiantes</p>\n<p style=\"text-align:left\">a sufrir, unos más perversa y profundamente</p>\n<p style=\"text-align:left\">suficientemente racionales para ponerle fin</p>\n<p style=\"text-align:left\">insuficientemente racionales seguiremos, felizmente</p>\n<p style=\"text-align:left\">sufriendo, unos más perversa y profundamente</p>\n<p style=\"text-align:left\">aquí yo con la escritura, el pensamiento en piedra</p>\n<p style=\"text-align:left\">fijación dolorosa de lo justamente impermanente</p></div>"
+    },
+    {
+      "id": "bloque-7",
+      "titulo": "los atardeceres que he inventariado",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">los atardeceres que he inventariado</p>\n<p style=\"text-align:left\">son de todos los colores</p>\n<p style=\"text-align:left\">los he visto azules, rojos, grises</p>\n<p style=\"text-align:left\">los he visto con el filtro de la soledad en los ojos</p>\n<p style=\"text-align:left\">los he visto sin verlos, por la caída sonora de la hora</p>\n<p style=\"text-align:left\">y he visto los atardeceres de antes de mi nacimiento y los que vendrán</p>\n<p style=\"text-align:left\">y he visto a hombres y mujeres que como yo los ven también</p>\n<p style=\"text-align:left\">cada uno desde sus celdas con ventanas, cuerpos con ojos</p>\n<p style=\"text-align:left\">cada uno atardeciendo, con sus distintas e iguales evocaciones, invocaciones</p>\n<p style=\"text-align:left\">todos ellos distintos e iguales, en la memoria de alguien</p>\n<p style=\"text-align:left\">igual que todos los atardeceres de esta tarde</p></div>"
+    },
+    {
+      "id": "bloque-8",
+      "titulo": "bastaría respirar",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">bastaría respirar</p>\n<p style=\"text-align:left\">para concluir el experimento de los siglos</p>\n<p style=\"text-align:left\">recibir la medianoche con los ojos abiertos</p>\n<p style=\"text-align:left\">para despertar a la promesa de la luz</p>\n<p style=\"text-align:left\">y la vida es así, transparente: en la jaula</p>\n<p style=\"text-align:left\">los dos pajaritos se tienen</p>\n<p style=\"text-align:left\">les basta con respirar para asombrarse</p>\n<p style=\"text-align:left\">nos bastaría con respirar para decir</p>\n<p style=\"text-align:left\">que nos tenemos y el porvenir</p></div>"
+    },
+    {
+      "id": "bloque-9",
+      "titulo": "amanecen el corazón y las venas",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">amanecen el corazón y las venas</p>\n<p style=\"text-align:left\">y el espejo mismo, material en bruto de la nada, te mira sin ojos:</p>\n<p style=\"text-align:left\">tu búsqueda de una música que matara sólo te ha dejado lisiado</p>\n<p style=\"text-align:left\">tu búsqueda de una metáfora verdadera ha poblado el olvido de falsedades</p>\n<p style=\"text-align:left\">tu búsqueda de un sueño de años te ha mantenido en vela</p>\n<p style=\"text-align:left\">y así hemos llegado a hoy, el único 1 de octubre de 2021 de la historia</p>\n<p style=\"text-align:left\">el único día en que escribiré esto y no lo otro</p>\n<p style=\"text-align:left\">el único día en que mi cena de siempre tendrá este sabor y no otro</p>\n<p style=\"text-align:left\">el único día en que sufriré letra por letra el nombre de esta mujer y no de otra</p>\n<p style=\"text-align:left\">esta fecha única de la historia</p>\n<p style=\"text-align:left\">y por ello mismo nula, irrisoria</p></div>"
+    },
+    {
+      "id": "bloque-10",
+      "titulo": "por los caminos del Cid Campeador",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">por los caminos del Cid Campeador</p>\n<p style=\"text-align:left\">nos topamos el primer <em>cielo </em>castellano</p>\n<p style=\"text-align:left\">largo tiempo desde el asombro de algún griego</p>\n<p style=\"text-align:left\">que nombró <em>koilon</em> el agujero que cubre el mundo entero</p>\n<p style=\"text-align:left\">fondo del teatro de fuegos de antiguos sueños</p>\n<p style=\"text-align:left\">grieta móvil hacia el interminable afuera:</p>\n<p style=\"text-align:left\">hoy, siglos abajo, caigo en el mismo pozo </p>\n<p style=\"text-align:left\">y soy la espera de caer tras caer</p>\n<p style=\"text-align:left\">y la mirada, que es encendida espera</p></div>"
+    },
+    {
+      "id": "bloque-11",
+      "titulo": "hoy me pregunté de nuevo",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">hoy me pregunté de nuevo</p>\n<p style=\"text-align:left\">quién habrá visto en su vida un espejo</p>\n<p style=\"text-align:left\">si sólo nos hemos visto a nosotros</p>\n<p style=\"text-align:left\">y no la nada cristalizada, la materia prima del silencio</p>\n<p style=\"text-align:left\">la forma primigenia de la falta de forma en la Tierra</p>\n<p style=\"text-align:left\">elemento sin mezcla del vacío</p>\n<p style=\"text-align:left\">que hoy devuelve insistente al niño que ha envejecido</p>\n<p style=\"text-align:left\">y la pesada ceniza de sus muertos</p>\n<p style=\"text-align:left\">pero que quizá en una noche sin testigos revele</p>\n<p style=\"text-align:left\">una mirada verdadera</p></div>"
+    },
+    {
+      "id": "bloque-12",
+      "titulo": "estar en presencia de una inteligencia nítida, acaso alimentada en la carencia",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">estar en presencia de una inteligencia nítida, acaso alimentada en la carencia</p>\n<p style=\"text-align:left\">estar en presencia de unos ojos brillantes, acaso encenizados de leer la historia</p>\n<p style=\"text-align:left\">estar en presencia de un libro verídico, acaso hecho de silencios blancos y negros</p>\n<p style=\"text-align:left\">estar en presencia de una idea sólida, acaso hecha de paradojas insolubles</p>\n<p style=\"text-align:left\">estar en presencia de una melodía memorable, acaso hecha de recuerdos de sueños:</p>\n<p style=\"text-align:left\">por un minuto de duración en la soledad</p>\n<p style=\"text-align:left\">presenciar el rastro de lo humano</p></div>"
+    },
+    {
+      "id": "bloque-13",
+      "titulo": "sin otro instrumento de la verdad que la paradoja",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">sin otro instrumento de la verdad que la paradoja</p>\n<p style=\"text-align:left\">y tal vez otro: la contradicción</p>\n<p style=\"text-align:left\">y cargando estos nombres que he sido o quisiera ser en la huida de mí</p>\n<p style=\"text-align:left\">cargando esta patria que hablo, la lengua</p>\n<p style=\"text-align:left\">cargando estas líneas mías que siempre muertas sobrevivirán a la muerte mía</p>\n<p style=\"text-align:left\">cargando esto o aquello en todos los tiempos, inútil e inútiles</p>\n<p style=\"text-align:left\">y sobre todo con el dolor fingido del dolor, el dolor que duele</p>\n<p style=\"text-align:left\">y los días que se viven con un propósito pero sin los días, para los días otros</p>\n<p style=\"text-align:left\">tengo las multitudes de Whitman, que acaso me incluyeron anónimo</p>\n<p style=\"text-align:left\">tengo las vidas de Borges, con todas las formas del tiempo</p>\n<p style=\"text-align:left\">y no soy nada, diría Pessoa</p></div>"
+    },
+    {
+      "id": "bloque-14",
+      "titulo": "palabras errantes en la hoja que escribo:",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">palabras errantes en la hoja que escribo:</p>\n<p style=\"text-align:left\">recojo las formas</p>\n<p style=\"text-align:left\">cuando el instante se desborda</p>\n<p style=\"text-align:left\">y soy lo que queda de nada</p>\n<p style=\"text-align:left\">y me pregunto si habrá ruta posible de palabras</p>\n<p style=\"text-align:left\">aún inexplorada y posible</p>\n<p style=\"text-align:left\">cuando esta, queriéndose flecha al abismo</p>\n<p style=\"text-align:left\">no es más que su sombra callada</p></div>"
+    },
+    {
+      "id": "bloque-15",
+      "titulo": "con otras caras, otros nombres",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">con otras caras, otros nombres</p>\n<p style=\"text-align:left\">otros lenguajes, otros mitos</p>\n<p style=\"text-align:left\">distintas nacionalidades, distintos lastres</p>\n<p style=\"text-align:left\">distintos destinos, distintos tropiezos</p>\n<p style=\"text-align:left\">diferentes lados del corazón rotos, diferentes</p>\n<p style=\"text-align:left\">recuerdos olvidados</p>\n<p style=\"text-align:left\">diferentes deslealtades, diferentes convicciones</p>\n<p style=\"text-align:left\">otros apetitos, otros mares y arenas</p>\n<p style=\"text-align:left\">la misma búsqueda y la huida</p>\n<p style=\"text-align:left\">Poe, Baudelaire, Rimbaud</p>\n<p style=\"text-align:left\">un haijin anónimo, luego Marguerite Duras</p>\n<p style=\"text-align:left\">Alejandro, luego Napoleón:</p>\n<p style=\"text-align:left\">un solo fantasma recorre los pasillos de la historia</p></div>"
+    },
+    {
+      "id": "bloque-16",
+      "titulo": "las letras de la página",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">las letras de la página</p>\n<p style=\"text-align:left\">tan llenas de sentido a través de los siglos</p>\n<p style=\"text-align:left\">pero tan frágiles:</p>\n<p style=\"text-align:left\">así mismo pueden borrarse</p>\n<p style=\"text-align:left\">y perderse su configuración precisa</p>\n<p style=\"text-align:left\">hasta que vuelvan a juntarse, nunca</p></div>"
+    },
+    {
+      "id": "bloque-17",
+      "titulo": "poder escribir, escribir",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">poder escribir, escribir</p>\n<p style=\"text-align:left\">escribir mis vidas</p>\n<p style=\"text-align:left\">escribir mi frustración y la de mi padre</p>\n<p style=\"text-align:left\">la espera sin nombre, los procesos y las transformaciones</p>\n<p style=\"text-align:left\">escribir todo eso para el fuego, pero también</p>\n<p style=\"text-align:left\">las cartas a algunas mujeres, mis iniciales con las de ellas, K. y finalmente la soledad</p>\n<p style=\"text-align:left\">la necesidad de la soledad</p>\n<p style=\"text-align:left\">la enfermedad de la mudez, escribir esto</p>\n<p style=\"text-align:left\">escribir que no logro escribir, de un tirón</p>\n<p style=\"text-align:left\">la dicha horrenda de poder darme a la tarea cada tarde y noche después de la oficina de 8:00 a 2:00</p>\n<p style=\"text-align:left\">escribir no sé qué vida y quemar la hoja, quemar mi vida</p>\n<p style=\"text-align:left\">como te pediré, amigo Max Brod, cuando me muera</p>\n<p style=\"text-align:left\">cuando me vaya finalmente al rincón de la muerte entero, llevándome la vida </p>\n<p style=\"text-align:left\">con la que luché cada día escribiendo otras vidas</p></div>"
+    },
+    {
+      "id": "bloque-18",
+      "titulo": "fe es hablarle a nadie",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">fe es hablarle a nadie</p>\n<p style=\"text-align:left\">pero tienes unas cosas, tienes una duda que escribe </p>\n<p style=\"text-align:left\">tienes un ruido entre músicas</p>\n<p style=\"text-align:left\">tienes los actos de bondad espontáneos</p>\n<p style=\"text-align:left\">te detienes por el camino para capturar el tiempo</p>\n<p style=\"text-align:left\">mirada hacia arriba, un pie en el subsuelo</p>\n<p style=\"text-align:left\">tienes la fe de quien le habla a nadie, yo</p>\n<p style=\"text-align:left\">que te hablo</p>\n<p style=\"text-align:left\">alguien hablando a alguien</p>\n<p style=\"text-align:left\">alguien solo con el cielo</p></div>"
+    },
+    {
+      "id": "bloque-19",
+      "titulo": "no tener nada que decir",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">no tener nada que decir</p>\n<p style=\"text-align:left\">carecer de valor para escuchar</p>\n<p style=\"text-align:left\">debería bastarme con respirar</p>\n<p style=\"text-align:left\">y en el mismo aliento maldecir a Dios </p>\n<p style=\"text-align:left\">y a los hombres por igual</p>\n<p style=\"text-align:left\">pero además de respirar aspiro a vivir</p>\n<p style=\"text-align:left\">qué será lo que me persigue a todas horas</p>\n<p style=\"text-align:left\">qué será lo que espera mi día para acabarse</p>\n<p style=\"text-align:left\">un olvido más, una noche abierta más:</p>\n<p style=\"text-align:left\">las noches en compañía duplican las estrellas</p>\n<p style=\"text-align:left\">las noches en soledad duplican la soledad</p></div>"
+    },
+    {
+      "id": "bloque-20",
+      "titulo": "el primer poema a los 40, como quería Bukowski",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">el primer poema a los 40, como quería Bukowski</p>\n<p style=\"text-align:left\">o a cualquier edad: siempre tarde</p>\n<p style=\"text-align:left\">será que llega siempre tarde el “mal de luna” (Lugones)</p>\n<p style=\"text-align:left\">ves, he puesto a Bukowski junto a Lugones</p>\n<p style=\"text-align:left\">debo ser el primero, debo estar loco como los poetas</p>\n<p style=\"text-align:left\">los poetas que encarno cuando me preguntas qué me pasa y no sé responder</p>\n<p style=\"text-align:left\">la poesía de no saber no decir no querer no ver no poder</p>\n<p style=\"text-align:left\">la poesía de mirarte mirarme como si yo aquí estuviera</p>\n<p style=\"text-align:left\">cuando en realidad estoy en el poema que quisiera escribirte y no podré</p>\n<p style=\"text-align:left\">el poema que es sólo mirarte, pues no existe otra pena</p></div>"
+    },
+    {
+      "id": "bloque-21",
+      "titulo": "ayer decía no saber",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">ayer decía no saber</p>\n<p style=\"text-align:left\">y fue sabio no saber ayer, se siente tan lejos esa fecha irrepetible</p>\n<p style=\"text-align:left\">acaso no ocurrió la fecha y lo que tengo es un poema</p>\n<p style=\"text-align:left\">o lo que queda después de escribir el poema</p>\n<p style=\"text-align:left\">lo que queda después de escribir no poder escribirlo</p>\n<p style=\"text-align:left\">un olvido más, alargando la memoria</p></div>"
+    },
+    {
+      "id": "bloque-22",
+      "titulo": "nada, salvo el ocasional estar como de milagro, obedeciendo las duras leyes de la malditez",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">nada, salvo el ocasional estar como de milagro, obedeciendo las duras leyes de la malditez</p>\n<p style=\"text-align:left\">salvo el continuado no saber cómo sostenerse, cómo llamarse</p>\n<p style=\"text-align:left\">salvo uno o dos besos que nos será dado dar en esta tierra</p>\n<p style=\"text-align:left\">uno o dos besos que habrá que dar hoy y no a cualquiera:</p>\n<p style=\"text-align:left\">te miro, te miro y si muero de cualquier otra forma esta página valdrá </p>\n<p style=\"text-align:left\">como mi muerte verdadera</p></div>"
+    },
+    {
+      "id": "bloque-23",
+      "titulo": "para el animal que sobrevive en la noche sin tregua",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">para el animal que sobrevive en la noche sin tregua</p>\n<p style=\"text-align:left\">todo cambia</p>\n<p style=\"text-align:left\">nada es como debería pues no hay <em>deber</em></p>\n<p style=\"text-align:left\">y esta sensación de que el tiempo va demasiado rápido</p>\n<p style=\"text-align:left\">es el tiempo que va demasiado rápido</p>\n<p style=\"text-align:left\">quizá enloquecido en el último tramo hacia la meta</p>\n<p style=\"text-align:left\">mientras yo te digo que sólo la música espera</p></div>"
+    },
+    {
+      "id": "bloque-24",
+      "titulo": "nombras la memoria como un espejo roto:",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">nombras la memoria como un espejo roto:</p>\n<p style=\"text-align:left\">cada fragmento refleja un tiempo distinto</p>\n<p style=\"text-align:left\">olvida lo que toca y recuerda lo que oculta</p>\n<p style=\"text-align:left\">así como el espejo reparado olvida su reflejo</p>\n<p style=\"text-align:left\">y guarda en su fondo lo que no fue</p></div>"
+    },
+    {
+      "id": "bloque-25",
+      "titulo": "dos hombres conversan, ambos llamados David",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">dos hombres conversan, ambos llamados David</p>\n<p style=\"text-align:left\">uno de ellos David Foster Wallace</p>\n<p style=\"text-align:left\">conversan sobre la literatura, la fama, el conflicto de estar vivo a esta hora en este lugar</p>\n<p style=\"text-align:left\">y Wallace cuenta esta anécdota:</p>\n<p style=\"text-align:left\">fastidiado por las canciones populares de amor lastimero</p>\n<p style=\"text-align:left\">insistentes en su radio de los años 90</p>\n<p style=\"text-align:left\">un día decidió mal-escucharlas como metáforas:</p>\n<p style=\"text-align:left\">la lamentación de <em>why did you leave me, baby</em></p>\n<p style=\"text-align:left\">ahora dirigida a Dios, al ser, al propio tiempo</p>\n<p style=\"text-align:left\">y de repente toda la inanidad en el aire adquirió este timbre trágico</p>\n<p style=\"text-align:left\">de síntoma profundo de nuestro tiempo de adicciones sustitutivas:</p>\n<p style=\"text-align:left\">ves lúcida belleza, como la viera Borges, en todas partes</p></div>"
+    },
+    {
+      "id": "bloque-26",
+      "titulo": "de los poemas famosos que podría dedicarte, voy a escribirte yo mismo uno algún día",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">de los poemas famosos que podría dedicarte, voy a escribirte yo mismo uno algún día</p>\n<p style=\"text-align:left\">serán palabras de algo siendo palabras de nada</p>\n<p style=\"text-align:left\">palabras que siendo algo como un dibujito que te haga o un collar que te regale serán más nada que esas nadas</p>\n<p style=\"text-align:left\">será la nada que uso para abrigarme y para abrazarte con mis brazos de nada, naditas nadas</p>\n<p style=\"text-align:left\">mis años de nada y las nadas que poseo y mis bobas naderías del habla</p>\n<p style=\"text-align:left\">así como nada es protestar porque me has dicho que no te quiera (que el querer entonces te quiera, loca)</p>\n<p style=\"text-align:left\">nada es decir que de repente me dueles y me dueles como las mejores cosas, como el sol, Alicia en el país desmaravillado</p>\n<p style=\"text-align:left\">pero todo es tu pelo de sueños y canciones tan malas y senos que protegen el corazón</p>\n<p style=\"text-align:left\">todo es tu locura como de impredecible luna y tus lágrimas de quién sabe</p>\n<p style=\"text-align:left\">nada soy yo, nada vale que se pierda tu cara entre la gente en un mes o mañana</p>\n<p style=\"text-align:left\">todo eres tú toda y lo que quiero decir: no recuerdo si nos conocimos o si nos olvidaremos, pero hoy llenas con todo mi nada</p></div>"
+    },
+    {
+      "id": "bloque-27",
+      "titulo": "lo único que ocurre en medio de las cosas",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">lo único que ocurre en medio de las cosas</p>\n<p style=\"text-align:left\">lo por olvidar que tengo por recuerdo inventado</p>\n<p style=\"text-align:left\">que me quisieras o no me quisieras, qué sé yo</p>\n<p style=\"text-align:left\">que viera el cielo o no lo viera en una tarde cualquiera</p>\n<p style=\"text-align:left\">mi memoria feliz es lo único que ha ocurrido, no la tristeza de lo olvidado</p>\n<p style=\"text-align:left\">las cosas que no ocurrieron merecen recordarse</p>\n<p style=\"text-align:left\">yo habré abusado de tu imagen como otros de la mía</p>\n<p style=\"text-align:left\">al final qué es y qué no es, la muerte les da la razón a los cínicos de la historia</p>\n<p style=\"text-align:left\">la muerte también es una memoria</p></div>"
+    },
+    {
+      "id": "bloque-28",
+      "titulo": "ya todo está en ruinas",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">ya todo está en ruinas</p>\n<p style=\"text-align:left\">y el tiempo data</p>\n<p style=\"text-align:left\">de ayer apenas:</p>\n<p style=\"text-align:left\">pasa al fin tus brazos por mi cuello</p>\n<p style=\"text-align:left\">calienta mi sangre con tu carne</p>\n<p style=\"text-align:left\">dame morada en tu mirada</p></div>"
+    },
+    {
+      "id": "bloque-29",
+      "titulo": "los azares desconocidos que formaron nuestro necesario día, viajera que llega",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">los azares desconocidos que formaron nuestro necesario día, viajera que llega</p>\n<p style=\"text-align:left\">y los azares que quedan: adivinar la cantidad de besos que aún nos será dado dar</p>\n<p style=\"text-align:left\">confiar en no agotarlos hoy aun con el ansia de tu boca con mi boca</p>\n<p style=\"text-align:left\">mujer colmada de magnetismo para mis labios de hierro</p>\n<p style=\"text-align:left\">con los que diré además que me basta para vivir que tú seas tú, hoy </p>\n<p style=\"text-align:left\">que amaneces en mis pensamientos con tu atrevimiento de mujer soñada</p>\n<p style=\"text-align:left\">y vas descontando estrellas en el atardecer incensurable de arreboles y fortunas</p>\n<p style=\"text-align:left\">y te acuestas a mi lado plegable entera </p>\n<p style=\"text-align:left\">en la noche despierta y que perdura</p></div>"
+    },
+    {
+      "id": "bloque-30",
+      "titulo": "los parajes oscuros de quién sabe qué memoria o futuro",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">los parajes oscuros de quién sabe qué memoria o futuro</p>\n<p style=\"text-align:left\">el cuerpo convulsiona y la mente tiembla</p>\n<p style=\"text-align:left\">la noche dicta su sentencia de vistas atroces, la noche</p>\n<p style=\"text-align:left\">con su red de profundidades</p>\n<p style=\"text-align:left\">hasta que quién sabe qué agujero de luz en medio</p>\n<p style=\"text-align:left\">tregua en medio de la pesada nada</p>\n<p style=\"text-align:left\">te deja despertar con la mujer amada </p>\n<p style=\"text-align:left\">a tu lado, sonriendo</p></div>"
+    },
+    {
+      "id": "bloque-31",
+      "titulo": "no es el absurdo de la existencia",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">no es el absurdo de la existencia</p>\n<p style=\"text-align:left\">lo que nos quiebra:</p>\n<p style=\"text-align:left\">es la ausencia de los que amamos, ellos mismos</p>\n<p style=\"text-align:left\">atributo de la nada</p></div>"
+    },
+    {
+      "id": "bloque-32",
+      "titulo": "en Moisés Eva, Sarai, Raquel",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">en Moisés Eva, Sarai, Raquel</p>\n<p style=\"text-align:left\">en Homero Penélope, Casandra, Helena</p>\n<p style=\"text-align:left\">en mi poema Victoria, Carla, Ximena:</p>\n<p style=\"text-align:left\">basta con respirar</p>\n<p style=\"text-align:left\">para dictar una magia</p>\n<p style=\"text-align:left\">basta con dormir</p>\n<p style=\"text-align:left\">para soñar la noche</p>\n<p style=\"text-align:left\">basta con ser ahora o después</p>\n<p style=\"text-align:left\">para agregar a la arena del reloj</p>\n<p style=\"text-align:left\">y vanamente decir nombres</p>\n<p style=\"text-align:left\">en el silencio de la hora vana</p>\n<p style=\"text-align:left\">para decir haber vivido</p>\n<p style=\"text-align:left\">esta vida exacta y no otra de tantas</p></div>"
+    },
+    {
+      "id": "bloque-33",
+      "titulo": "corriendo el cuerpo tras su sombra",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">corriendo el cuerpo tras su sombra</p>\n<p style=\"text-align:left\">corriendo la sombra tras el tiempo</p>\n<p style=\"text-align:left\">deberé ponerme en marcha</p>\n<p style=\"text-align:left\">abrir la ventana y lanzarme</p>\n<p style=\"text-align:left\">o civilizadamente abrir la puerta y salir</p>\n<p style=\"text-align:left\">da lo mismo</p>\n<p style=\"text-align:left\">vamos hacia la misma muerte</p>\n<p style=\"text-align:left\">iniciar el acelerador y salir del barrio, salir de la ciudad</p>\n<p style=\"text-align:left\">poner mi vida en piloto automático y des-pensar mis pensamientos</p>\n<p style=\"text-align:left\">desdibujar este nombre o el otro:</p>\n<p style=\"text-align:left\">siempre hay algún nombre en todas las huidas</p>\n<p style=\"text-align:left\">finalmente el propio en esa otra, la lápida</p></div>"
+    },
+    {
+      "id": "bloque-34",
+      "titulo": "la guerra secreta de estar viviendo los mejores años",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">la guerra secreta de estar viviendo los mejores años</p>\n<p style=\"text-align:left\">y cuando esté en el pensamiento de alguien por última vez </p>\n<p style=\"text-align:left\">y finalmente me desvanezca:</p>\n<p style=\"text-align:left\">una obra justa </p>\n<p style=\"text-align:left\">y completa</p></div>"
+    },
+    {
+      "id": "bloque-35",
+      "titulo": "el novio obsequioso que de nuevo corre en el afán de la ciudad",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">el novio obsequioso que de nuevo corre en el afán de la ciudad</p>\n<p style=\"text-align:left\">el filósofo muerto que perdura en su libro acechando la verdad</p>\n<p style=\"text-align:left\">el físico premiado que perfecciona la bomba:</p>\n<p style=\"text-align:left\">el tema de todos es la misma muerte misma</p>\n<p style=\"text-align:left\">la misma sola trama</p></div>"
+    },
+    {
+      "id": "bloque-36",
+      "titulo": "la serena resignación de ver el cielo",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">la serena resignación de ver el cielo</p>\n<p style=\"text-align:left\">como una discontinuidad de altos edificios</p>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:left\">ver llover en el día que pasa </p></div>"
+    },
+    {
+      "id": "bloque-37",
+      "titulo": "de las tardes que fotografío con paciencia y con prisa",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">de las tardes que fotografío con paciencia y con prisa</p>\n<p style=\"text-align:left\">esta de hoy, inofensiva apenas y azul pálida </p>\n<p style=\"text-align:left\">y que no invita a la memoria del lente</p>\n<p style=\"text-align:left\">acaso es más digna y memorable</p>\n<p style=\"text-align:left\">siendo sólo otra tarde</p>\n<p style=\"text-align:left\">siendo esta tarde y esta tan sólo</p></div>"
+    },
+    {
+      "id": "bloque-38",
+      "titulo": "yo, que solía prometer ",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">yo, que solía prometer </p>\n<p style=\"text-align:left\">que cada amanecer sería el último</p>\n<p style=\"text-align:left\">ahora me digo que he visto demasiados atardeceres </p>\n<p style=\"text-align:left\">y no puede quedar mucho</p>\n<p style=\"text-align:left\">pero leeré esto en el futuro y recordaré </p>\n<p style=\"text-align:left\">que la paciente noche espera</p></div>"
+    },
+    {
+      "id": "bloque-39",
+      "titulo": "recuperar el tiempo perdido de la mudez",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">recuperar el tiempo perdido de la mudez</p>\n<p style=\"text-align:left\">y reducirse bajo el peso grandilocuente de estatua muerta de los vivos:</p>\n<p style=\"text-align:left\">nada razonable</p>\n<p style=\"text-align:left\">en ninguna de estas tumbas andantes</p>\n<p style=\"text-align:left\">y su musgo de nuevo rocío de nueva mañana</p>\n<p style=\"text-align:left\">sin hilo conductor más allá del tiempo, que avanza siempre</p>\n<p style=\"text-align:left\">y no llega a nada</p></div>"
+    },
+    {
+      "id": "bloque-40",
+      "titulo": "basta mirar el cielo una sola noche",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">basta mirar el cielo una sola noche</p>\n<p style=\"text-align:left\">para constatar la brevedad aquí abajo</p>\n<p style=\"text-align:left\">y si Baudelaire hubiera logrado su suicidio a los 24 años</p>\n<p style=\"text-align:left\">si Borges el suyo a los 35</p>\n<p style=\"text-align:left\">si no lo hubieran logrado en su debido momento y no antes Paul Celan, Virginia Woolf, Lowry, Silva, tantos otros</p>\n<p style=\"text-align:left\">e incontables poetas menores que, dice Borges, llegaron antes a la meta del silencio</p>\n<p style=\"text-align:left\">sin todo ello no podrías tú ahora mirar arriba al final de cualquier día y constatar </p>\n<p style=\"text-align:left\">la brevedad tuya y mía</p></div>"
+    },
+    {
+      "id": "bloque-41",
+      "titulo": "esta verdad que te digo hoy y será mentira mañana",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">esta verdad que te digo hoy y será mentira mañana</p>\n<p style=\"text-align:left\">la misma verdad que fue otra hace un siglo y será de nuevo otra en 100 años</p>\n<p style=\"text-align:left\">las estrellas lejanas que para tu perro con su ojo de perro son nada, mucho menos <em>bellas</em></p>\n<p style=\"text-align:left\">y todo, todo tan profundamente hostil, tan no “hecho” para nosotros</p>\n<p style=\"text-align:left\">mas el valor de la insignificancia</p>\n<p style=\"text-align:left\">que mientras sigamos pretendiendo explicarlo todo no explicaremos nada</p>\n<p style=\"text-align:left\">nada de todo esto tan vasto para decirse <em>creado </em>por uno de nuestros pobres dioses</p>\n<p style=\"text-align:left\">dejo aquí mi deseo profundo de que este universo no sea un cementerio sino un semillero y, tal vez, nosotros, los Primeros, los Mayores</p></div>"
+    },
+    {
+      "id": "bloque-42",
+      "titulo": "un mundo orbita un silencio",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">un mundo orbita un silencio</p>\n<p style=\"text-align:left\">y un pueblo lanza su llamado al vacío:</p>\n<p style=\"text-align:left\">un pueblo con su historia y sus monedas</p>\n<p style=\"text-align:left\">su creencia y su ciencia, su desesperanza y su magia</p>\n<p style=\"text-align:left\">y sus individuos, que se buscan:</p>\n<p style=\"text-align:left\">la boca que lanza su llamado al vacío</p>\n<p style=\"text-align:left\">una boca con sus años y sus vidas, sus muertes</p>\n<p style=\"text-align:left\">y sus simulacros, una boca que busca a otra:</p>\n<p style=\"text-align:left\">un átomo con sus universos, que se buscan:</p>\n<p style=\"text-align:left\">un universo busca a otro</p>\n<p style=\"text-align:left\">un universo lanza su llamado al universo</p></div>"
+    },
+    {
+      "id": "bloque-43",
+      "titulo": "de niña, con su miedo a la oscuridad y su violenta protección del juguete y la propiedad privada",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">de niña, con su miedo a la oscuridad y su violenta protección del juguete y la propiedad privada</p>\n<p style=\"text-align:left\">de joven, con su rebeldía heroica y su afán irreflexivo de cambio</p>\n<p style=\"text-align:left\">de adulta, con su madurez inútil y su experiencia inútil, sorprendida de haber llegado hasta aquí:</p>\n<p style=\"text-align:left\">entonces muere una civilización, como todas</p></div>"
+    },
+    {
+      "id": "bloque-44",
+      "titulo": "dicen que el homo sapiens puso de moda en el continente matar ",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">dicen que el homo sapiens puso de moda en el continente matar </p>\n<p style=\"text-align:left\">para protegerse del frío con pieles de otras especies</p>\n<p style=\"text-align:left\">y hoy me dirijo a ti, ser humano, en toda tu fragilidad, testigo único del terror del tiempo</p>\n<p style=\"text-align:left\">con lengua de tiempo y de arena del desierto</p>\n<p style=\"text-align:left\">nombres de tiempo y de muertos</p>\n<p style=\"text-align:left\">recuerdos de tiempo y de no existencia</p>\n<p style=\"text-align:left\">cuando hasta la hormiga común puede pasar la prueba de reconocerse en el espejo</p>\n<p style=\"text-align:left\">entonces una de las partículas de una de las neuronas del vasto cuerpo en expansión desarrollará consciencia</p>\n<p style=\"text-align:left\">el sufrimiento será transformado en significado</p>\n<p style=\"text-align:left\">y esto lo escribirá el hombre en mi interior mientras yo haré cualquier otra cosa</p>\n<p style=\"text-align:left\">lo escribirá aquel que descubrirá que la lógica simple con la que siempre había calculado la vida </p>\n<p style=\"text-align:left\">es un enemigo de la simple vida</p></div>"
+    },
+    {
+      "id": "bloque-45",
+      "titulo": "al resguardo del libro, no a la intemperie de la vida",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">al resguardo del libro, no a la intemperie de la vida</p>\n<p style=\"text-align:left\">con el deseo inexplicable de desviar la mirada a la ventana</p>\n<p style=\"text-align:left\">acaso Dios sienta lo mismo en Su libro</p>\n<p style=\"text-align:left\">y nosotros, la nada</p></div>"
+    },
+    {
+      "id": "bloque-46",
+      "titulo": "buscar sin hallar",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">buscar sin hallar</p>\n<p style=\"text-align:left\">entre paja, entre hierba, entre olas, entre estrellas</p>\n<p style=\"text-align:left\">saber de antemano que no se hallará</p>\n<p style=\"text-align:left\">insistir en la pérdida </p>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:left\">lo pequeño de la palabra </p>\n<p style=\"text-align:left\">puesto al servicio de una aspiración sin límites</p>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:left\">será la muerte acaso</p>\n<p style=\"text-align:left\">sin merecerla</p>\n<p style=\"text-align:left\">sin haber trabajado la vida hasta morir</p>\n<p style=\"text-align:left\">todas las palabras dicen lo mismo</p>\n<p style=\"text-align:left\">todas dicen no decirlo</p>\n<p style=\"text-align:left\">y la lista de días pierde otro día</p></div>"
+    },
+    {
+      "id": "bloque-47",
+      "titulo": "un hombre delgado escribe en alemán en un cuaderno",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">un hombre delgado escribe en alemán en un cuaderno</p>\n<p style=\"text-align:left\">en alguna sala de espera de alguna estación, en 1922</p>\n<p style=\"text-align:left\">(pronto no podrá viajar, por su tos y su enfermedad)</p>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:left\">en la misma sala de espera otro hombre</p>\n<p style=\"text-align:left\">más joven pero ya vencido</p>\n<p style=\"text-align:left\">lee en inglés y no espera nada</p>\n<p style=\"text-align:left\">(sólo desea una copa en su mano, irse a imaginar otras vidas)</p>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:left\">llega un tren: Franz Kafka sube</p>\n<p style=\"text-align:left\">Fernando Pessoa no</p>\n<p style=\"text-align:left\">antes de que la puerta se cierre cruzan una mirada:</p>\n<p style=\"text-align:left\">ninguno ve al otro: no son nadie</p>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:left\">nada de importancia ha ocurrido: quedará escrito</p>\n<p style=\"text-align:left\">en una entrada cualquiera de diario, de fragmento</p></div>"
+    },
+    {
+      "id": "bloque-48",
+      "titulo": "coleccionista de vidas nadas",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">coleccionista de vidas nadas</p>\n<p style=\"text-align:left\">tratas de enumerar lo humano, lo que ya enumera cada uno cada día</p>\n<p style=\"text-align:left\">lo que ya agotó hace tanto la segunda encarnación del espíritu</p>\n<p style=\"text-align:left\">con Macbeth, Lear, Hamlet y las otras máscaras de la sola cara</p>\n<p style=\"text-align:left\">y el absurdo verbalizado sin caer, como caen los hombres</p>\n<p style=\"text-align:left\">por un hombre que fue todos y ninguno</p>\n<p style=\"text-align:left\">y colgó el disfraz del teatro humano con <em>La Tempestad</em></p>\n<p style=\"text-align:left\">para irse a otro escenario</p></div>"
+    },
+    {
+      "id": "bloque-49",
+      "titulo": "el encierro de la palabra",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">el encierro de la palabra</p>\n<p style=\"text-align:left\">el encierro del número</p>\n<p style=\"text-align:left\">y la realidad, ni palabra ni número, en libertad más allá de su nombre y su cifra</p>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:left\">ah, pero</p>\n<div class=\"basta-pausa\"></div>\n<p style=\"text-align:left\">el encierro de la palabra, también falsificable con la palabra</p>\n<p style=\"text-align:left\">el encierro del número, también falsificable con el número</p>\n<p style=\"text-align:left\">y la palabra por el número</p>\n<p style=\"text-align:left\">y la realidad, falsificable con la palabra y con el número, falsificable quizá por la libertad</p>\n<p style=\"text-align:left\">la libertad es lo único que hay y lo único que no existe</p></div>"
+    },
+    {
+      "id": "bloque-50",
+      "titulo": "todas las comprobaciones numéricas",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">todas las comprobaciones numéricas</p>\n<p style=\"text-align:left\">que deberían ser certezas</p>\n<p style=\"text-align:left\">y persiste una única certeza: </p>\n<p style=\"text-align:left\">la separación, la muerte</p>\n<p style=\"text-align:left\">la indeterminada certeza</p></div>"
+    },
+    {
+      "id": "bloque-51",
+      "titulo": "algo vaga por los pasillos de la historia",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">algo vaga por los pasillos de la historia</p>\n<p style=\"text-align:left\">que hace que un ensamblaje de madera, metal y cuero</p>\n<p style=\"text-align:left\">diseñado para imprimir libros</p>\n<p style=\"text-align:left\">parezca hoy a nuestros ojos un instrumento de tortura</p>\n<p style=\"text-align:left\">como entonces torturarían a los impresores</p>\n<p style=\"text-align:left\">por la circulación sediciosa del pensamiento</p>\n<p style=\"text-align:left\">en las mismas calles en que hoy la muerte </p>\n<p style=\"text-align:left\">hace deporte con cabezas</p>\n<p style=\"text-align:left\">y se envanecen vanamente</p>\n<p style=\"text-align:left\">en sus tribunas y plateas</p>\n<p style=\"text-align:left\">los inquisidores que aún quedan</p></div>"
+    },
+    {
+      "id": "bloque-52",
+      "titulo": "la noche vive por nosotros",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">la noche vive por nosotros</p>\n<p style=\"text-align:left\">cuando sin vivir sobrevivimos</p>\n<p style=\"text-align:left\">gran ciudad de anónimos vitales</p>\n<p style=\"text-align:left\">formas del frío y de las luces</p></div>"
+    },
+    {
+      "id": "bloque-53",
+      "titulo": "qué es un hombre en la oscuridad y el silencio:",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">qué es un hombre en la oscuridad y el silencio:</p>\n<p style=\"text-align:left\">apenas algo acostumbrado a tal punto al dolor antiguo</p>\n<p style=\"text-align:left\">que ahora en los días serenos se siente atontado </p>\n<p style=\"text-align:left\">o dormido o actuando</p>\n<p style=\"text-align:left\">cuando actuar es todo lo que sabe hacer el hombre</p>\n<p style=\"text-align:left\">en la oscuridad y el silencio</p></div>"
+    },
+    {
+      "id": "bloque-54",
+      "titulo": "lamiendo piedras para la sed",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">lamiendo piedras para la sed</p>\n<p style=\"text-align:left\">ha visto el ojo del tiempo y por Él ha sido visto:</p>\n<p style=\"text-align:left\">en ese momento se hará escritor</p>\n<p style=\"text-align:left\">o evangelizador</p>\n<p style=\"text-align:left\">e insultará a la muerte haciendo el amor</p>\n<p style=\"text-align:left\">haciendo la vida</p>\n<p style=\"text-align:left\">en un cementerio</p></div>"
+    },
+    {
+      "id": "bloque-55",
+      "titulo": "todo lo que se duele tiene cuerpo",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">todo lo que se duele tiene cuerpo</p>\n<p style=\"text-align:left\">y todo lo que sufre, piensa:</p>\n<p style=\"text-align:left\">aquella figura era mi padre enterándose</p>\n<p style=\"text-align:left\">¿con terror, con alegría?</p>\n<p style=\"text-align:left\">de que sería padre</p>\n<p style=\"text-align:left\">y los ojos, insuficientes para ver antes de la vida</p>\n<p style=\"text-align:left\">con las palabras, pequeñas para mostrar tantas vidas:</p>\n<p style=\"text-align:left\">esta figura soy yo a los 33 años, que escribo para cuando tenga 70</p>\n<p style=\"text-align:left\">tengo 12 años y escucho con miedo y fascinación la siniestra música que alguien pone en la casa del lado</p>\n<p style=\"text-align:left\">tengo 18 años y repito una y otra vez las últimas palabras de Gregorio Samsa</p>\n<p style=\"text-align:left\">las relaciones entre las cosas son claramente misteriosas:</p>\n<p style=\"text-align:left\">los ojos son pequeños para leer tantas vidas</p></div>"
+    },
+    {
+      "id": "bloque-56",
+      "titulo": "Pedro Cieza de León, cronista de las Américas",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">Pedro Cieza de León, cronista de las Américas</p>\n<p style=\"text-align:left\">su asombro que vaga por los siglos</p>\n<p style=\"text-align:left\">de selva negra a ciudad que encandila</p>\n<p style=\"text-align:left\">de que estas gentes decoraran más la tumba </p>\n<p style=\"text-align:left\">que la casa terrena:</p>\n<p style=\"text-align:left\">ese asombro deviene en mi asombro de los lugares </p>\n<p style=\"text-align:left\">que nadie frecuenta:</p>\n<p style=\"text-align:left\">una porción de espacio aéreo intransitado</p>\n<p style=\"text-align:left\">unas estatuas perdidas, desde siempre antiguas, en la selva</p>\n<p style=\"text-align:left\">un inesperado tomo de la biblioteca de John Dee</p>\n<p style=\"text-align:left\">—soñador de cosas, una fue la colonización de Norteamérica—</p>\n<p style=\"text-align:left\">en una estancia con libros, algún rincón con fantasma</p>\n<p style=\"text-align:left\">que habremos tú y yo pasado de largo</p>\n<p style=\"text-align:left\">sin darnos cuenta</p></div>"
+    },
+    {
+      "id": "bloque-57",
+      "titulo": "cuánta suerte que el mar ",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">cuánta suerte que el mar </p>\n<p style=\"text-align:left\">sea una palabra tan corta, corta</p>\n<p style=\"text-align:left\">más pequeña que una gota</p>\n<p style=\"text-align:left\">y que el tiempo, el gran tiempo</p>\n<p style=\"text-align:left\">sea sólo un servidor del instante de la muerte</p></div>"
+    },
+    {
+      "id": "bloque-58",
+      "titulo": "la búsqueda por la vida allá afuera",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">la búsqueda por la vida allá afuera</p>\n<p style=\"text-align:left\">afuera del arca, afuera de la mañana</p>\n<p style=\"text-align:left\">afuera de sí mismo, de la frontera en el mapa</p>\n<p style=\"text-align:left\">y del cordón umbilical que llamamos gravedad:</p>\n<p style=\"text-align:left\">esta barca azul de pescadores desolados</p>\n<p style=\"text-align:left\">un anzuelo transoceánico a la compañía</p>\n<p style=\"text-align:left\">con cada soledad preparando la gran sola</p>\n<p style=\"text-align:left\">del último aliento</p></div>"
+    },
+    {
+      "id": "bloque-59",
+      "titulo": "al pie de la muerte pregunto si he vivido",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">al pie de la muerte pregunto si he vivido</p>\n<p style=\"text-align:left\">al pie de la muerte pierdo la memoria</p>\n<p style=\"text-align:left\">como Dios sólo reconozco palabras de necesidad, dolor y gozo</p>\n<p style=\"text-align:left\">son siglos de una tensión inviable llamada sociedad</p>\n<p style=\"text-align:left\">mapas de líneas mal trazadas para contener a billones de mal nacidos</p>\n<p style=\"text-align:left\">sangres y sangres de tintas de páginas de palabras bienintencionadas de guerra</p>\n<p style=\"text-align:left\">bondades y músicas y simetrías y cimas de exaltada locura:</p>\n<p style=\"text-align:left\">Gilgamesh, Moisés</p>\n<p style=\"text-align:left\">Teseo, Beowulf</p>\n<p style=\"text-align:left\">sabemos tras todo esto que lo que reúne a los hombres no es la gesta feliz </p>\n<p style=\"text-align:left\">sino la muerte y la búsqueda</p></div>"
+    },
+    {
+      "id": "bloque-60",
+      "titulo": "pasando por el tiempo sin tocarlo",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">pasando por el tiempo sin tocarlo</p>\n<p style=\"text-align:left\">sin saber la hora ni el día</p>\n<p style=\"text-align:left\">hasta ya muerto y enterrado añadiré líneas al monólogo</p>\n<p style=\"text-align:left\">hasta ya transportado de cuerpo en cuerpo por otros gusanos</p>\n<p style=\"text-align:left\">pues qué hace el niño sino quejarse</p>\n<p style=\"text-align:left\">qué hace el hombre sino quejarse</p>\n<p style=\"text-align:left\">qué hace este poema</p></div>"
+    },
+    {
+      "id": "bloque-61",
+      "titulo": "sé que como las cosas prefieren ocurrir, ocurren",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">sé que como las cosas prefieren ocurrir, ocurren</p>\n<p style=\"text-align:left\">no hay nada detrás de la nada y ocupo un día sin más</p>\n<p style=\"text-align:left\">insisto en el sueño y el diálogo con los muertos y una inquietud sin nombre</p>\n<p style=\"text-align:left\">pero además deberé enmudecer por completo para renunciar:</p>\n<p style=\"text-align:left\">ni siquiera estas palabras que dicen lo que soy </p>\n<p style=\"text-align:left\">me pertenecerán</p></div>"
+    },
+    {
+      "id": "bloque-62",
+      "titulo": "yo sólo creo en los silencios, en el silencio grande, el de lo profundo",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">yo sólo creo en los silencios, en el silencio grande, el de lo profundo</p>\n<p style=\"text-align:left\">en la vanidad de los pequeños actos, necesarios para las grandes transformaciones</p>\n<p style=\"text-align:left\">en las abstracciones humanas: la justicia, el equilibrio</p>\n<p style=\"text-align:left\">en las verdades naturales: la injusticia, el desequilibrio, la supervivencia, el juego sin más</p>\n<p style=\"text-align:left\">creo en la palabra precisa, vana como todo lo demás</p>\n<p style=\"text-align:left\">en las distracciones del intelecto, vanas como todo lo demás</p>\n<p style=\"text-align:left\">creo en las creencias, vanas</p>\n<p style=\"text-align:left\">en la risa, la bondad gratuita, la amistad, la belleza</p>\n<p style=\"text-align:left\">y también creo que alguna vez existí, derroche inescapable de causalidad</p>\n<p style=\"text-align:left\">en la necesidad de que todo sea como es</p>\n<p style=\"text-align:left\">aun con esta página que intenta cambiarlo</p></div>"
+    },
+    {
+      "id": "bloque-63",
+      "titulo": "continua frustración la de estar vivos",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">continua frustración la de estar vivos</p>\n<p style=\"text-align:left\">la de estar en silencio con tal palabrería dentro</p>\n<p style=\"text-align:left\">la de apetecer todo lo que ya se tiene y se ha tenido</p>\n<p style=\"text-align:left\">la del pasatiempo de los vaivenes eléctricos del cerebro</p>\n<p style=\"text-align:left\">la de ser uno y no ser todos</p>\n<p style=\"text-align:left\">la de ser uno y no ser nada</p>\n<p style=\"text-align:left\">la del sol el tiempo las cosas</p>\n<p style=\"text-align:left\">la de ser en la tarde que no cambia y que oscurece</p>\n<p style=\"text-align:left\">ser en cada letra de tal nombre cada cifra de tal año</p>\n<p style=\"text-align:left\">ser en esta inmóvil búsqueda</p></div>"
+    },
+    {
+      "id": "bloque-64",
+      "titulo": "qué siente la escisión del ser:",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">qué siente la escisión del ser:</p>\n<p style=\"text-align:left\">la agitación del porvenir incontrolable</p>\n<p style=\"text-align:left\">el sopor del presente inabarcable</p>\n<p style=\"text-align:left\">la silueta de la palabra impronunciable</p>\n<p style=\"text-align:left\">la frustración del silencio de años</p>\n<p style=\"text-align:left\">el abatimiento del despertar</p>\n<p style=\"text-align:left\">la risa del absurdo</p>\n<p style=\"text-align:left\">la calma de la desesperanza:</p>\n<p style=\"text-align:left\">entonces siente tú este sentir tal como es, sin intentar moldearlo</p>\n<p style=\"text-align:left\">sin dejarlo colorear las nubes blancas del día</p>\n<p style=\"text-align:left\">siente tú el sentimiento como algo anterior y siempre presente</p>\n<p style=\"text-align:left\">que el sentimiento es sólo una apariencia más de las apariencias</p></div>"
+    },
+    {
+      "id": "bloque-65",
+      "titulo": "era 1971 y Samuel Beckett daba indicaciones a un actor:",
+      "ocultarTitulo": true,
+      "html": "<div class=\"basta-texto poema\"><p style=\"text-align:left\">era 1971 y Samuel Beckett daba indicaciones a un actor:</p>\n<p style=\"text-align:left\"><em>así como la vida, el torturador no libera a su víctima hasta haberle exprimido una cantidad exacta de</em><em> agonía</em></p>\n<p style=\"text-align:left\">pero cuál es esa cantidad, imagino al actor preguntando</p>\n<p style=\"text-align:left\">de la misma manera que al altar mi madre se lo ha preguntado</p>\n<p style=\"text-align:left\">mi padre a la bebida, yo al silencio</p>\n<p style=\"text-align:left\">y en algún lugar alguien registra cada deuda en un libro</p>\n<p style=\"text-align:left\">y ese registro es un solo poema que se lee en vidas</p>\n<p style=\"text-align:left\">líneas que se adhieren noche a noche, nacimiento a nacimiento</p>\n<p style=\"text-align:left\">y se anulan necesarias y se completan con cada miedo secreto y cada hora secreta</p>\n<p style=\"text-align:left\">cada recuerdo de ojos olvidados, cada duda que regresa</p>\n<p style=\"text-align:left\">cada fuente que refresca, cada mañana entrevista y que no llega</p>\n<p style=\"text-align:left\">cada gato dormido, cada guerra que alarga la guerra</p>\n<p style=\"text-align:left\">cada encierro de la palabra, cada dios que se despierta</p>\n<p style=\"text-align:left\">cada amor que nos encuentra, cada puerta cerrada o abierta</p>\n<p style=\"text-align:left\">cada gota que continúa el diluvio, cada éxtasis, cada rayo que delata la distancia</p>\n<p style=\"text-align:left\">cada casa de nuestros padres a la que volvemos, cada sombra de la caverna</p>\n<p style=\"text-align:left\">cada misterio que no cede, cada promesa</p>\n<p style=\"text-align:left\">cada insomnio de asombro por reconocernos en la larga cadena</p>\n<p style=\"text-align:left\">cada verso del único poema</p></div>"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+/* Estilos exclusivos de Basta con respirar */
+.basta-texto p { margin:0; white-space:pre-wrap; hyphens:none; overflow-wrap:break-word; }
+.basta-pausa { height:1.85em; }
+.basta-texto.poema p { padding-left:1.25em; text-indent:-1.25em; }
+.basta-texto.nota p + p { margin-top:0.8em; }
