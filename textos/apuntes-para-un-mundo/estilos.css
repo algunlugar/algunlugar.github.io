@@ -1,0 +1,7 @@
+/* Estilos exclusivos de Apuntes para un mundo */
+.versalitas { font-variant: small-caps; }
+.paralelos { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:1.5em 1.25em; }
+.paralelos p { text-align:left; text-indent:1em; }
+.nota-pie { margin-top:2em; border-top:1px solid #999; padding-top:.8em; font-size:.85em; }
+.nota-pie p { display:inline; text-indent:0; }
+@media(max-width:600px){ .paralelos { gap:1.2em .8em; font-size:.9em; } .paralelos p { text-indent:0; } }
