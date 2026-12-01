@@ -19,7 +19,7 @@
 }
 
 /* Títulos de los cinco apartados de la primera parte */
-.inv-texto.poemas > p:first-child { font-weight: bold; }
+.inv-texto.poemas > p:first-child { font-weight: 700 !important; }
 
 /* Esperanza: aumento de tamaño únicamente en móviles */
 @media(max-width:600px) {
