@@ -21,7 +21,7 @@
 /* Títulos de los cinco apartados de la primera parte */
 .inv-texto.poemas > p:first-child { font-weight: bold; }
 
-/* Esperanza: aumento moderado únicamente en móviles */
+/* Esperanza: aumento de tamaño únicamente en móviles */
 @media(max-width:600px) {
- .inv-texto.visual:not(.desaparicion) { font-size: .9em; }
+ .inv-texto.visual:not(.desaparicion) { font-size: 1.05em; }
 }
